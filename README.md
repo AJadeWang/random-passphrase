@@ -50,7 +50,7 @@ Designed for **mass on-boarding and off-boarding** scenarios, such as:
 4. Push to main branch
 
 ## 🚀 Live Web App Demonstration
-[Try it here](https://random-pass-phrase.web.app/)
+[Try it here](https://random-passphrase.web.app/)
 ```
-https://random-pass-phrase.web.app/
+https://random-passphrase.web.app/
 ```
