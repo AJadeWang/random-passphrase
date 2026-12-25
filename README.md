@@ -1,5 +1,5 @@
 # 🔐 Secure Passphrase Generator
-
+ 
 A **zero-data-storage**, client-side passphrase generator built with vanilla HTML, CSS, and JavaScript. Deployed to Firebase Hosting for fast, secure, and private access.
 
 ## 💡 Why This Exists
